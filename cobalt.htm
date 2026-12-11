@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBALT (Co - 27) - Sắc Xanh Coban, Pin Li-ion, Điểm Curie ~1.115°C &amp; Vitamin B12</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter, Space Grotesk & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        },
+                        co27: {
+                            sky: '#38bdf8',
+                            cobalt: '#3b82f6',
+                            indigo: '#818cf8',
+                            amber: '#f59e0b',
+                        }
+                    },
+                    boxShadow: {
+                        'co27-sky': '0 0 28px rgba(56, 189, 248, 0.34), 0 0 56px rgba(129, 140, 248, 0.18)',
+                        'co27-amber': '0 0 28px rgba(245, 158, 11, 0.35), 0 0 56px rgba(59, 130, 246, 0.16)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Lưới tọa độ khoa học mờ trên nền slate-950 */
+        .scientific-grid {
+            background-color: #020617;
+            background-image:
+                linear-gradient(to right, rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(129, 140, 248, 0.045) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        /* Hiệu ứng kính mờ chuẩn khoa học hiện đại */
+        .glass {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="scientific-grid text-slate-200 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden">
+
+    <!-- Ánh sáng nền xanh lam Coban, tím/indigo & hổ phách-đồng -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-44 -left-44 w-[32rem] h-[32rem] bg-sky-500/14 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-44 w-[36rem] h-[36rem] bg-amber-500/12 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-[28rem] h-[28rem] bg-indigo-500/12 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- 1. THANH ĐIỀU HƯỚNG DÍNH PHÍA TRÊN -->
+    <nav class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/85 border-b border-sky-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Logo Co-27 · COBALT -->
+                <a href="#overview" class="flex items-center gap-3 group flex-shrink-0">
+                    <span class="px-2.5 h-9 rounded-xl bg-gradient-to-br from-sky-400 via-blue-500 to-indigo-400 flex items-center justify-center text-slate-950 font-mono font-extrabold text-sm shadow-co27-sky group-hover:scale-105 transition-transform">
+                        27 Co
+                    </span>
+                    <div class="flex flex-col">
+                        <span class="font-display font-bold tracking-wider text-white text-sm sm:text-base leading-none">
+                            Co-27 · COBALT
+                        </span>
+                        <span class="text-[10px] font-mono text-sky-300 tracking-widest mt-0.5">
+                            ⁵⁹Co (~100%) • [Ar] 3d⁷ 4s² • PIN LI-ION / XANH COBAN / CURIE 1.115°C
+                        </span>
+                    </div>
+                </a>
+
+                <!-- 5 liên kết cuộn mượt -->
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-sky-300 transition-colors">Tổng quan</a>
+                    <a href="#atom-model" class="hover:text-indigo-300 transition-colors">Mô hình nguyên tử</a>
+                    <a href="#properties-spectrum" class="hover:text-sky-300 transition-colors">Tính chất &amp; Phổ</a>
+                    <a href="#lab" class="px-3.5 py-1.5 rounded-xl bg-sky-500/15 border border-sky-400/40 text-sky-200 hover:bg-sky-500/25 hover:shadow-co27-sky transition-all flex items-center gap-1.5">
+                        <i data-lucide="flask-conical" class="w-4 h-4 text-sky-300"></i> Phòng thí nghiệm
+                    </a>
+                    <a href="#applications-quiz" class="hover:text-amber-300 transition-colors">Ứng dụng &amp; Trắc nghiệm</a>
+                </div>
+
+                <!-- Nút nhảy nhanh trên thiết bị di động -->
+                <div class="md:hidden">
+                    <a href="#lab" class="px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-400/40 text-sky-200 text-xs font-mono">
+                        Lab Pin / Curie
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION & THẺ TUẦN HOÀN TƯƠNG TÁC Co-27 -->
+    <header id="overview" class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/80 scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Nội dung giới thiệu & các thông số chuẩn -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full glass border border-sky-500/35 text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                        <span class="text-sky-300">KIM LOẠI CHUYỂN TIẾP SẮT TỪ NHÓM 9, CHU KỲ 4 • Z = 27</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-indigo-300">PIN LI-ION &amp; SIÊU HỢP KIM</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-amber-300">SẮC XANH COBAN &amp; CURIE ~1.115 °C</span>
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-sky-300 via-blue-400 to-indigo-300">
+                            COBALT (Co - 27)
+                        </span>
+                        <span class="block text-xl sm:text-3xl lg:text-4xl font-semibold text-slate-300 mt-2">
+                            Pin Li-ion &amp; Siêu Hợp Kim, Sắc Xanh Coban &amp; Điểm Curie ~1.115 °C
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Cobalt (số nguyên tử <span class="font-mono text-sky-300 font-semibold">Z = 27</span>, nguyên tử khối <span class="font-mono text-white font-semibold">~58,933 u</span>, đồng vị tự nhiên <span class="font-mono text-indigo-300 font-semibold">⁵⁹Co ~100%</span>) có cấu hình electron <span class="font-mono text-sky-300 font-semibold">[Ar] 3d⁷ 4s²</span>, khối lượng riêng <span class="font-mono text-white font-semibold">~8,86–8,90 g/cm³</span>, nóng chảy <span class="font-mono text-amber-300 font-semibold">~1.495 °C</span> và sôi <span class="font-mono text-amber-300 font-semibold">~2.927 °C</span>. Thuộc <strong class="text-sky-300">Nhóm 9, Chu kỳ 4</strong> với tính <strong class="text-amber-300">sắt từ và điểm Curie cao ~1.115 °C</strong>, Cobalt giữ vai trò then chốt trong <strong class="text-sky-300">pin Li-ion &amp; siêu hợp kim chịu nhiệt</strong> cũng như tạo <strong class="text-indigo-300">sắc xanh coban CoAl₂O₄</strong> đặc trưng.
+                    </p>
+
+                    <!-- Nút hành động -->
+                    <div class="flex flex-wrap gap-4 pt-1">
+                        <a href="#lab" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-400 text-slate-950 font-bold text-sm sm:text-base shadow-co27-sky hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <i data-lucide="flask-conical" class="w-4 h-4"></i> Mở Phòng Thí Nghiệm (Pin Li-ion &amp; Curie ~1.115°C)
+                        </a>
+                        <a href="#atom-model" class="px-6 py-3.5 rounded-xl glass border border-indigo-400/40 hover:border-indigo-400 text-indigo-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <i data-lucide="atom" class="w-4 h-4 text-indigo-400"></i> Mô Hình Nguyên Tử ⁵⁹Co
+                        </a>
+                    </div>
+
+                    <!-- Bảng thông số chuẩn của Cobalt -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-4">
+                        <div class="p-3.5 rounded-2xl glass border border-slate-800 hover:border-sky-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Z • Nguyên tử khối</div>
+                            <div class="text-sm sm:text-base font-mono font-extrabold text-sky-300 mt-1">Z=27 • ~58,933 u</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Nhóm 9, Chu kỳ 4</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl glass border border-slate-800 hover:border-indigo-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Cấu hình e⁻</div>
+                            <div class="text-xs sm:text-sm font-mono font-bold text-white mt-1.5">[Ar] 3d⁷ 4s²</div>
+                            <div class="text-[10px] text-indigo-300 mt-0.5">K:2 L:8 M:15 N:2</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl glass border border-slate-800 hover:border-sky-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng riêng</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-sky-300 mt-1.5">~8,86–8,90 g/cm³</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">HCP / FCC</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl glass border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nóng chảy / Sôi</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-amber-300 mt-1.5">~1.495 / ~2.927 °C</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Siêu hợp kim</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl glass border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Điểm Curie</div>
+                            <div class="text-base sm:text-lg font-mono font-extrabold text-amber-300 mt-1">~1.115 °C</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Sắt từ cao</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl glass border border-slate-800 hover:border-indigo-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Đồng vị tự nhiên</div>
+                            <div class="text-base sm:text-lg font-mono font-extrabold text-white mt-1">⁵⁹Co ~100%</div>
+                            <div class="text-[10px] text-indigo-300 mt-0.5">27p + 32n</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ nguyên tố Co-27 tương tác (Nhấp để chuyển đổi giữa Chế độ A & Chế độ B) -->
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div id="co27PeriodicCard" role="button" tabindex="0"
+                        title="Nhấp để chuyển đổi giữa Chế độ A: Pin Li-ion & Siêu hợp kim (Co²⁺/Co³⁺ & Co⁰) và Chế độ B: Sắc xanh Coban & Từ tính Curie cao (CoAl₂O₄ & ~1.115 °C)"
+                        class="relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass border-2 border-sky-400/65 shadow-co27-sky transition-all duration-500 hover:scale-[1.02]">
+
+                        <div class="flex justify-between items-start">
+                            <span id="cardZ27" class="font-mono text-4xl font-extrabold text-sky-300 transition-colors">27</span>
+                            <div class="text-right">
+                                <span id="cardModeBadge27" class="inline-block px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-200 font-mono text-xs border border-sky-400/40 transition-all">
+                                    Chế độ A: Pin Li-ion &amp; Siêu hợp kim
+                                </span>
+                                <div class="text-xs font-mono text-slate-400 mt-1.5">2, 8, 15, 2 • Nhóm 9</div>
+                            </div>
+                        </div>
+
+                        <div class="my-7 text-center">
+                            <div id="cardSymbolCo27" class="font-display text-8xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-sky-200 to-indigo-400 drop-shadow-[0_0_20px_rgba(56,189,248,0.65)] transition-all duration-500">
+                                Co
+                            </div>
+                            <div class="text-xl font-display font-bold tracking-widest text-white uppercase mt-2">
+                                Cobalt
+                            </div>
+                            <div id="cardSub27" class="text-xs font-mono text-sky-300 mt-1.5">
+                                Co²⁺/Co³⁺ &amp; Co⁰ • Cathode Li-ion &amp; Tuabin chịu nhiệt
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800 flex justify-between items-center font-mono text-xs">
+                            <div>
+                                <span class="text-slate-400 block text-[10px]">Nguyên tử khối</span>
+                                <span class="text-white font-bold text-sm">~58,933 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-slate-400 block text-[10px]">Chế độ hiển thị</span>
+                                <span id="cardMeta27" class="text-indigo-300 font-bold text-sm">Co²⁺/Co³⁺ &amp; Co⁰ • ⁵⁹Co</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-3 text-center text-[11px] font-mono text-slate-400">
+                            <i data-lucide="repeat" class="w-3.5 h-3.5 inline mr-1 text-sky-400"></i> Nhấp thẻ để đổi Chế độ A (Pin &amp; Siêu hợp kim) / Chế độ B (Xanh Coban &amp; Curie)
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-24">
+
+        <!-- 3. MÔ HÌNH NGUYÊN TỬ ⁵⁹Co TƯƠNG TÁC (HTML5 CANVAS) -->
+        <section id="atom-model" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full bg-gradient-to-b from-blue-400 to-teal-300 shadow-co27-blue"></span>
+                        Mô Hình Nguyên Tử Cobalt-59 (⁵⁹Co) Tương Tác
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Hạt nhân đồng vị tự nhiên <span class="text-indigo-300 font-mono">⁵⁹Co (~100%)</span> gồm <span class="text-sky-400 font-mono">27 proton</span> và <span class="text-slate-200 font-mono">32 neutron</span> dao động nhẹ tại tâm, bao quanh bởi <span class="text-amber-300 font-mono">27 electron</span> trên 4 lớp vỏ (<span class="font-mono text-white">K: 2, L: 8, M: 15, N: 2</span>), làm nổi bật cấu hình hóa trị <span class="font-mono text-amber-300">3d⁷</span> và <span class="font-mono text-sky-300">4s²</span>.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-300 glass px-3.5 py-2 rounded-xl border border-slate-800">
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400 inline-block"></span> Proton (27)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> Neutron (32)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block shadow-[0_0_8px_#fbbf24]"></span> 3d⁷ &amp; 4s²</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 glass border border-slate-800 rounded-3xl p-4 sm:p-6">
+                <!-- Khung Canvas Nguyên tử Co-59 -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center min-h-[400px] sm:min-h-[500px]" id="co27-atom-wrapper">
+                    <canvas id="co27AtomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- HUD thông tin nguyên tử -->
+                    <div class="absolute top-3 left-3 pointer-events-none font-mono text-[11px] sm:text-xs bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 space-y-0.5">
+                        <div class="text-slate-300">HẠT NHÂN: <span class="text-blue-300">⁵⁹Co (27p + 32n) • ~100%</span></div>
+                        <div id="co27ValenceHud" class="text-amber-300">HÓA TRỊ 3d⁷ 4s², SPIN &amp; PHOTON: ĐANG BẬT</div>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển & bảng phân bố từng lớp vỏ tương tác -->
+                <div class="lg:col-span-4 flex flex-col justify-between space-y-4 bg-slate-900/90 p-5 rounded-2xl border border-slate-800">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+                            <h3 class="font-display font-bold text-white text-lg flex items-center gap-2">
+                                <i data-lucide="sliders" class="w-4 h-4 text-blue-400"></i> Điều Khiển Nguyên Tử
+                            </h3>
+                            <button type="button" id="co27PlayPauseBtn"
+                                class="px-3 py-1.5 rounded-xl bg-blue-500/20 border border-blue-400/40 text-blue-200 font-mono text-xs font-bold hover:bg-blue-500/30 transition-all flex items-center gap-1.5 cursor-pointer">
+                                <i id="co27PlayPauseIcon" data-lucide="pause" class="w-3.5 h-3.5"></i>
+                                <span id="co27PlayPauseText">Tạm dừng</span>
+                            </button>
+                        </div>
+
+                        <!-- Thanh trượt tốc độ quay -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-1.5">
+                                <label for="co27SpeedSlider" class="text-slate-300 font-medium">Tốc độ quay electron</label>
+                                <span id="co27SpeedValue" class="font-mono text-sky-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="co27SpeedSlider" min="0.1" max="3" step="0.1" value="1"
+                                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-sky-400">
+                        </div>
+
+                        <!-- Bật/tắt đường quỹ đạo -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Đường quỹ đạo</div>
+                                <div class="text-[11px] text-slate-400">4 lớp vỏ K → N</div>
+                            </div>
+                            <button type="button" id="toggleCo27OrbitsBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-sky-400 transition-colors duration-200">
+                                <span id="toggleCo27OrbitsKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Bật/tắt hiệu ứng hóa trị, spin & photon -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-amber-500/30">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Hóa trị, spin &amp; photon</div>
+                                <div class="text-[11px] text-slate-400">Phân lớp 3d⁷ &amp; hóa trị 4s²</div>
+                            </div>
+                            <button type="button" id="toggleCo27ValenceBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-amber-400 transition-colors duration-200">
+                                <span id="toggleCo27ValenceKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Chuyển góc nhìn 2D / 3D -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Góc nhìn 2D / 3D</div>
+                                <div class="text-[11px] text-slate-400">Mặt phẳng hoặc góc nghiêng 3D</div>
+                            </div>
+                            <button type="button" id="toggleCo273DBtn"
+                                class="px-3 py-1 rounded-lg bg-indigo-500/20 border border-indigo-400/40 text-indigo-200 font-mono text-xs font-bold hover:bg-indigo-500/30 transition-all cursor-pointer">
+                                Góc nhìn: 3D
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bảng thống kê phân bố từng lớp vỏ tương tác (K: 2, L: 8, M: 15, N: 2) -->
+                    <div class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+                        <div class="flex justify-between items-center text-xs font-mono">
+                            <span class="text-slate-400 uppercase">Phân bố từng lớp vỏ</span>
+                            <span class="text-amber-300 font-bold">3d⁷ 4s² • Tổng 27 e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2 text-center font-mono">
+                            <button type="button" data-co-shell="K"
+                                class="co-shell-btn p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-400/60 transition-all cursor-pointer">
+                                <div class="text-[10px] text-slate-400">K (n=1)</div>
+                                <div class="text-sm font-bold text-white">2</div>
+                            </button>
+                            <button type="button" data-co-shell="L"
+                                class="co-shell-btn p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-400/60 transition-all cursor-pointer">
+                                <div class="text-[10px] text-slate-400">L (n=2)</div>
+                                <div class="text-sm font-bold text-white">8</div>
+                            </button>
+                            <button type="button" data-co-shell="M"
+                                class="co-shell-btn p-2 rounded-lg bg-amber-950/60 border border-amber-400/50 hover:border-amber-300 transition-all cursor-pointer">
+                                <div class="text-[10px] text-amber-300">M (3d⁷)</div>
+                                <div class="text-sm font-bold text-amber-200">15</div>
+                            </button>
+                            <button type="button" data-co-shell="N"
+                                class="co-shell-btn p-2 rounded-lg bg-sky-950/60 border border-sky-400/50 hover:border-sky-300 transition-all cursor-pointer">
+                                <div class="text-[10px] text-sky-300">N (4s²)</div>
+                                <div class="text-sm font-bold text-sky-200">2</div>
+                            </button>
+                        </div>
+                        <div id="co27ShellDetail" class="text-[11px] text-slate-300 font-sans pt-1 bg-slate-900/70 p-2.5 rounded-xl border border-slate-800/80">
+                            <strong class="text-amber-300 font-mono">Lớp M (n=3 • 15 e⁻):</strong> Gồm <span class="font-mono text-white">3s² 3p⁶ 3d⁷</span>; 7 electron ở phân lớp <span class="font-mono text-amber-300">3d⁷</span> góp phần tạo momen từ và màu sắc phức chất đặc trưng của Cobalt (nhấp hoặc di chuột vào K, L, M, N).
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. LỊCH SỬ (1735), HÓA TRỊ & BIỂU ĐỒ QUANG PHỔ (400–750 nm) -->
+        <section id="properties-spectrum" class="scroll-mt-20 space-y-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Lịch sử phát hiện năm 1735 bởi Georg Brandt & sắc xanh coban CoAl₂O₄ -->
+                <div class="lg:col-span-6 rounded-3xl glass border border-slate-800 hover:border-sky-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400">
+                                <i data-lucide="compass" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-xl sm:text-2xl font-bold text-white">Georg Brandt (1735) &amp; Sắc Xanh Coban</h2>
+                                <p class="text-xs font-mono text-slate-400">Phân biệt với bismut • Quặng "kobold" • CoAl₂O₄ / Co²⁺</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Năm <strong class="text-white">1735</strong>, nhà hóa học Thụy Điển <strong class="text-sky-300">Georg Brandt</strong> đã cô lập và chứng minh rằng sắc xanh đặc trưng trong thủy tinh là do một nguyên tố kim loại mới — <strong class="text-indigo-300">Cobalt</strong> — chứ không phải bismut, tách rõ khỏi các hợp chất bismut và quặng chứa asen/lưu huỳnh mà thợ mỏ xưa gọi là <em>"kobold"</em> (từ tên gọi yêu tinh mỏ trong truyền thuyết khi quặng giải phóng khí độc lúc nung).
+                            </p>
+                            <p>
+                                Từ thủy tinh xanh cổ đại đến sắc tố <strong class="text-sky-200">xanh coban</strong> kinh điển (<strong class="font-mono text-indigo-300">CoAl₂O₄</strong> cấu trúc spinel và các hợp chất <strong class="font-mono text-sky-300">Co²⁺</strong>), hợp chất coban tạo sắc xanh lam bền nhiệt, bền ánh sáng cho gốm sứ, men và thủy tinh nghệ thuật.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-sky-950/35 border border-sky-400/25 text-xs text-sky-200 flex items-center gap-2.5">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-indigo-300 flex-shrink-0"></i>
+                        <span><strong>Sắc xanh coban CoAl₂O₄:</strong> Chuyển dịch điện tử <span class="font-mono">d–d</span> của ion <span class="font-mono">Co²⁺</span> hấp thụ mạnh dải ~510–650 nm (đặc biệt vùng vàng–cam), làm nổi bật sắc xanh lam sâu.</span>
+                    </div>
+                </div>
+
+                <!-- Tính chất vật lý & hóa học chuẩn -->
+                <div class="lg:col-span-6 rounded-3xl glass border border-slate-800 hover:border-indigo-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
+                                <i data-lucide="layers" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-xl sm:text-2xl font-bold text-white">Tính Chất Vật Lý &amp; Hóa Học</h2>
+                                <p class="text-xs font-mono text-slate-400">Kim loại chuyển tiếp sắt từ Nhóm 9, Chu kỳ 4 • Curie ~1.115 °C</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Số nguyên tử &amp; Nguyên tử khối</span>
+                                <span class="font-mono font-bold text-sky-300">Z = 27 • ~58,933 u • ⁵⁹Co ~100%</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Cấu hình electron</span>
+                                <span class="font-mono font-bold text-amber-300">[Ar] 3d⁷ 4s²</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Khối lượng riêng</span>
+                                <span class="font-mono font-bold text-indigo-300">~8,86–8,90 g/cm³</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Nóng chảy / Sôi / Curie</span>
+                                <span class="font-mono font-bold text-amber-300">~1.495 °C / ~2.927 °C / ~1.115 °C</span>
+                            </li>
+                            <li class="flex justify-between py-2">
+                                <span class="text-slate-400">Trạng thái hóa trị &amp; dạng</span>
+                                <span class="font-semibold text-slate-200 text-right">Co⁰ (kim loại sắt từ), Co²⁺ (hồng nhạt/xanh lam tùy phối trí), Co³⁺ (phức bền / pin cathode)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between font-mono">
+                        <span>Nhóm 9 • Chu kỳ 4</span>
+                        <span class="text-sky-300">Phổ khả kiến: 400 – 750 nm</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bộ chuyển đổi so sánh trạng thái (Co⁰, Co²⁺, Co³⁺) + Biểu đồ quang phổ khả kiến (400–750 nm) -->
+            <div class="rounded-3xl glass border border-sky-500/30 p-6 sm:p-8 shadow-co27-sky space-y-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-sky-400">So sánh trạng thái oxi hóa &amp; phổ khả kiến</span>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Co⁰ (Kim loại sắt từ), Co²⁺ (Hồng nhạt/Xanh lam tùy phối trí) &amp; Co³⁺ (Phức chất bền / Pin cathode)
+                        </h3>
+                    </div>
+
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnCoState0"
+                            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-slate-200 hover:text-white transition-all cursor-pointer">
+                            Co⁰ (Kim loại sắt từ)
+                        </button>
+                        <button type="button" id="btnCoState2"
+                            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 transition-all cursor-pointer">
+                            Co²⁺ (Hồng nhạt/Xanh lam tùy phối trí)
+                        </button>
+                        <button type="button" id="btnCoState3"
+                            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            Co³⁺ (Phức chất bền / Pin cathode)
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Cột mô tả trạng thái -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="coStateSwatch" class="w-6 h-6 rounded-full bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)] flex-shrink-0 transition-all"></span>
+                            <span id="coStateBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold">
+                                Co²⁺ (3d⁷) • Hồng nhạt bát diện / Xanh lam tứ diện &amp; CoAl₂O₄
+                            </span>
+                        </div>
+
+                        <h4 id="coStateTitle" class="font-display text-xl font-bold text-white">
+                            Co²⁺ — Hồng Nhạt Bát Diện [Co(H₂O)₆]²⁺ Hoặc Xanh Lam Sâu Tứ Diện / Xanh Coban (~510–650 nm)
+                        </h4>
+
+                        <p id="coStateDesc" class="text-sm text-slate-300 leading-relaxed">
+                            Ion <strong class="text-sky-300">Co²⁺ (3d⁷)</strong> đổi màu theo hình học phối trí: phức bát diện ngậm nước <strong class="font-mono text-rose-300">[Co(H₂O)₆]²⁺</strong> thường có sắc hồng nhạt (hấp thụ quanh ~510 nm), trong khi cấu trúc tứ diện hoặc men/thủy tinh <strong class="font-mono text-indigo-300">CoAl₂O₄</strong> có dải hấp thụ <strong class="text-amber-300">d–d</strong> rộng quanh <strong class="text-sky-300">~510–650 nm</strong> làm nổi bật sắc xanh lam sâu.
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs font-mono">
+                            <div class="text-slate-400">Đặc tính quang &amp; phối trí:</div>
+                            <div id="coStateHighlight" class="text-sky-300 font-bold text-sm">Chuyển dịch d–d của Co²⁺ (~510–650 nm) &amp; sắc xanh coban</div>
+                            <div id="coStateNote" class="text-slate-400 font-sans pt-1">
+                                Sự thay đổi phối tử và hình học phối trí làm biến đổi cường độ và vị trí dải hấp thụ d–d.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biểu đồ phổ khả kiến & hấp thụ – phát xạ vùng 400–750 nm hỗ trợ di chuột hover -->
+                    <div class="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-4 sm:p-5 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-mono font-bold text-white">BIỂU ĐỒ PHỔ KHẢ KIẾN &amp; HẤP THỤ – PHÁT XẠ (400 – 750 nm)</div>
+                                <div id="coSpecHoverReadout" class="text-[11px] font-mono text-sky-300 mt-0.5">
+                                    Di chuột (hover) qua biểu đồ để xem bước sóng (nm), màu sắc và giải thích quang/hóa học
+                                </div>
+                            </div>
+                            <span id="coSpecModeTag" class="px-2.5 py-1 rounded-lg bg-sky-500/15 border border-sky-400/35 text-sky-200 font-mono text-[11px] self-start sm:self-auto">
+                                Phổ Co²⁺ (~510–650 nm d–d)
+                            </span>
+                        </div>
+                        <canvas id="coSpectrumCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+                        <div class="flex flex-wrap justify-between text-[11px] font-mono text-slate-400 pt-1">
+                            <span id="coCurveLegend" class="text-sky-300 font-bold">● Đường liền: Hấp thụ d–d của Co²⁺ (~510–650 nm) &amp; sắc xanh coban</span>
+                            <span class="text-indigo-300">● Di chuột (hover) để xem bước sóng &amp; giải thích</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHÒNG THÍ NGHIỆM TƯƠNG TÁC (CHẾ ĐỘ A: PIN LI-ION | CHẾ ĐỘ B: ĐIỂM CURIE ~1.115 °C & SIÊU HỢP KIM) -->
+        <section id="lab" class="scroll-mt-20">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-sky-950/35 glass border border-sky-500/35 p-6 sm:p-10 shadow-co27-sky">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-950/90 border border-sky-400/40 text-sky-300 text-xs font-mono mb-2.5">
+                            <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> PHÒNG THÍ NGHIỆM TƯƠNG TÁC COBALT
+                        </div>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+                            Mô Phỏng Pin Li-ion &amp; Cực Dương Chứa Cobalt | Điểm Curie ~1.115 °C &amp; Siêu Hợp Kim Cobalt
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-1.5">
+                            Chuyển đổi giữa <strong class="text-sky-300">Chế độ A: Pin Li-ion &amp; Cực dương chứa Cobalt</strong> (điều chỉnh mức sạc SoC và tải dòng) và <strong class="text-amber-300">Chế độ B: Điểm Curie ~1.115 °C &amp; Siêu hợp kim Cobalt</strong> (điều chỉnh nhiệt độ từ <span class="font-mono text-white">25 °C</span> đến <span class="font-mono text-white">1.250 °C</span>).
+                        </p>
+                    </div>
+
+                    <!-- Bộ chuyển đổi 2 chế độ phòng thí nghiệm -->
+                    <div class="inline-flex rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start">
+                        <button type="button" id="btnCoLabA"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 shadow-co27-sky transition-all cursor-pointer">
+                            Chế độ A: Pin Li-ion &amp; Cathode Co
+                        </button>
+                        <button type="button" id="btnCoLabB"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            Chế độ B: Curie ~1.115°C &amp; Siêu hợp kim
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-stretch">
+                    <!-- Cột điều khiển & thông số -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+
+                        <!-- Bảng điều khiển Chế độ A: Pin Li-ion & cực dương chứa Cobalt -->
+                        <div id="liIonCoPanel" class="bg-slate-950/90 p-5 rounded-2xl border border-sky-500/30 space-y-5">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <label for="coCathodeRatioSlider" class="text-sm font-semibold text-white">Mức sạc (SoC) &amp; Tỉ trọng hoạt động Co:</label>
+                                    <span id="coCathodeRatioValue" class="text-2xl font-mono font-extrabold text-sky-400">65%</span>
+                                </div>
+                                <input type="range" id="coCathodeRatioSlider" min="5" max="100" step="1" value="65"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-indigo-400 via-sky-400 to-amber-400 accent-white">
+                                <div class="flex justify-between text-[11px] font-mono text-slate-500 mt-1">
+                                    <span>5% (SoC thấp)</span>
+                                    <span>50%</span>
+                                    <span>100% (SoC đầy)</span>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <label for="chargeRateTempSlider" class="text-sm font-semibold text-white">Tải dòng phóng/sạc &amp; Nhiệt độ cell:</label>
+                                    <span id="chargeRateTempValue" class="text-2xl font-mono font-extrabold text-indigo-300">50%</span>
+                                </div>
+                                <input type="range" id="chargeRateTempSlider" min="5" max="100" step="1" value="50"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-amber-400 to-rose-500 accent-white">
+                                <div class="flex justify-between text-[11px] font-mono text-slate-500 mt-1">
+                                    <span>5% (Tải nhẹ)</span>
+                                    <span>50%</span>
+                                    <span>100% (Tải cao / Nhiệt tăng)</span>
+                                </div>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-sky-950/30 border border-sky-400/25 text-xs text-slate-300 space-y-1.5 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Cấu trúc lớp cathode &amp; nhiệt:</span>
+                                    <span id="cathodeStabilityText" class="text-sky-300 font-bold">Ổn định tốt</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Điện áp cell &amp; dòng Li⁺:</span>
+                                    <span id="cathodeEfficiencyText" class="text-indigo-300 font-bold">~3,78 V • Ổn định nhiệt tốt</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bảng điều khiển Chế độ B: Điểm Curie ~1.115 °C & siêu hợp kim Cobalt (25 °C -> 1.250 °C) -->
+                        <div id="coCurieAlloyPanel" class="hidden bg-slate-950/90 p-5 rounded-2xl border border-amber-500/35 space-y-5">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <label for="coTempSlider" class="text-sm font-semibold text-white">Nhiệt độ mẫu Cobalt / Siêu hợp kim:</label>
+                                    <span id="coTempValue" class="text-2xl font-mono font-extrabold text-sky-300">25 °C</span>
+                                </div>
+                                <input type="range" id="coTempSlider" min="25" max="1250" step="5" value="25"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-indigo-400 to-amber-400 accent-white">
+                                <div class="flex justify-between text-[11px] font-mono text-slate-500 mt-1">
+                                    <span>25 °C (Sắt từ)</span>
+                                    <span>1.115 °C (Curie)</span>
+                                    <span>1.250 °C (Siêu hợp kim)</span>
+                                </div>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs space-y-2">
+                                <div class="flex justify-between font-mono">
+                                    <span class="text-slate-400">Định hướng spin từ:</span>
+                                    <span id="coCurieStateText" class="text-sky-300 font-bold">SẮT TỪ ĐỊNH HƯỚNG (T &lt; ~1.115 °C)</span>
+                                </div>
+                                <div class="flex justify-between font-mono">
+                                    <span class="text-slate-400">Độ bền nhiệt siêu hợp kim Co:</span>
+                                    <span id="coSuperalloyStrengthText" class="text-amber-300 font-bold">Rất cao (chịu nhiệt tốt)</span>
+                                </div>
+                                <p id="coCurieExplainText" class="text-slate-300 leading-relaxed pt-1">
+                                    Cobalt có điểm Curie cao (~1.115 °C), giữ định hướng spin sắt từ ở nhiệt độ cao hơn nhiều kim loại khác, trong khi siêu hợp kim nền Co duy trì độ bền cơ nhiệt ấn tượng.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Ghi chú khoa học của chế độ hiện tại -->
+                        <div id="co27LabNoteCard" class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-sky-300">Cực dương chứa Cobalt trong pin Li-ion:</strong> Khung oxit lớp chứa coban hỗ trợ chuyển dịch ion Li⁺ thuận nghịch khi sạc/xả; tăng mức sạc SoC cao kết hợp tải dòng lớn làm tăng dòng ion và nhiệt độ cell cần được quản lý an toàn.
+                        </div>
+                    </div>
+
+                    <!-- Cột Canvas mô phỏng thí nghiệm -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <div class="relative flex-1 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden min-h-[380px] sm:min-h-[430px]" id="co27-lab-canvas-wrapper">
+                            <canvas id="co27LabCanvas" class="w-full h-full block"></canvas>
+                            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-between items-center gap-2 pointer-events-none bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] font-mono">
+                                <span id="co27LabLeftTag" class="text-sky-300">CHẾ ĐỘ A: PIN LI-ION &amp; CATHODE Co</span>
+                                <span id="co27LabRightTag" class="text-indigo-300">CẤU TRÚC LỚP, Li⁺ &amp; ỔN ĐỊNH NHIỆT</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 4 NHÓM ỨNG DỤNG & BÀI TRẮC NGHIỆM 3 CÂU HỎI -->
+        <section id="applications-quiz" class="scroll-mt-20 space-y-16">
+            <!-- 4 nhóm ứng dụng thực tiễn -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full bg-gradient-to-b from-sky-400 to-amber-400 shadow-co27-sky"></span>
+                        4 Nhóm Ứng Dụng Tiêu Biểu Của Cobalt (Co)
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Pin sạc Li-ion &amp; lưu trữ năng lượng, siêu hợp kim chịu nhiệt tuabin &amp; hàng không, sắc tố xanh coban CoAl₂O₄, cùng nam châm SmCo, xúc tác &amp; y sinh/đồng vị ⁶⁰Co.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="group rounded-2xl glass border border-slate-800 hover:border-sky-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-5">
+                            <i data-lucide="battery-charging" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">1. Pin Sạc Li-ion &amp; Lưu Trữ Năng Lượng</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Cobalt là thành phần quan trọng trong vật liệu cực dương (cathode) pin lithium-ion cho thiết bị di động, xe điện và hệ lưu trữ năng lượng, góp phần ổn định cấu trúc lớp khi intercalate ion Li⁺; chuỗi cung ứng vật liệu cần chú trọng khai thác bền vững và tái chế.
+                        </p>
+                    </div>
+
+                    <div class="group rounded-2xl glass border border-slate-800 hover:border-amber-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-5">
+                            <i data-lucide="flame" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">2. Siêu Hợp Kim Chịu Nhiệt Tuabin &amp; Hàng Không</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Siêu hợp kim nền coban giữ độ bền cơ học, chống mài mòn, chống ăn mòn nóng và oxi hóa tốt ở nhiệt độ cao trong cánh tuabin khí, buồng đốt và động cơ hàng không.
+                        </p>
+                    </div>
+
+                    <div class="group rounded-2xl glass border border-slate-800 hover:border-indigo-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400 mb-5">
+                            <i data-lucide="palette" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">3. Sắc Tố Xanh Coban, Gốm Sứ &amp; Thủy Tinh</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Hợp chất <span class="font-mono text-indigo-300">CoAl₂O₄</span> (xanh coban) và các oxit/silicat coban tạo sắc xanh lam rực rỡ, bền màu trước ánh sáng và nhiệt độ cao trong gốm sứ, men tráng và thủy tinh nghệ thuật.
+                        </p>
+                    </div>
+
+                    <div class="group rounded-2xl glass border border-slate-800 hover:border-sky-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-5">
+                            <i data-lucide="magnet" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">4. Nam Châm SmCo, Xúc Tác &amp; Y Sinh / ⁶⁰Co</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Dùng trong nam châm <span class="font-mono text-amber-300">SmCo</span> chịu nhiệt, xúc tác công nghiệp (như tổng hợp nhiên liệu/hóa chất), nhân corrin của <strong class="text-sky-300">vitamin B₁₂</strong> và đồng vị phóng xạ <span class="font-mono text-indigo-300">⁶⁰Co</span> trong y học/tiệt trùng — đòi hỏi kiểm soát nghiêm ngặt an toàn phóng xạ và khai thác vật liệu.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bài trắc nghiệm 3 câu hỏi về Cobalt -->
+            <div class="rounded-3xl glass border border-slate-800 p-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-sky-400 uppercase tracking-wider">Trắc nghiệm tương tác</span>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Bài Trắc Nghiệm 3 Câu Hỏi Về Nguyên Tố Cobalt (Co - 27)
+                        </h3>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-800 font-mono text-sm">
+                            Điểm: <span id="co27QuizScore" class="text-sky-400 font-bold">0 / 3</span>
+                        </div>
+                        <button type="button" id="resetCo27QuizBtn"
+                            class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200 transition-colors cursor-pointer">
+                            Làm lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="co27QuizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+                    <!-- Câu hỏi được render bởi JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER KHOA HỌC -->
+    <footer class="relative z-10 border-t border-slate-800/90 bg-slate-950 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-mono">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-sky-400 to-amber-400 animate-pulse"></span>
+                <span>Co-27 · COBALT (⁵⁹Co ~100%) • PIN LI-ION • SẮC XANH COBAN CoAl₂O₄ • CURIE ~1.115 °C</span>
+            </div>
+            <div class="text-slate-500 text-center sm:text-right">
+                Z = 27 • ~58,933 u • [Ar] 3d⁷ 4s² • ~8,86–8,90 g/cm³ • Nóng chảy ~1.495 °C / Sôi ~2.927 °C
+            </div>
+        </div>
+    </footer>
+
+    <!-- MÃ JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+
+            // =========================================================================
+            // 1. THẺ TUẦN HOÀN TƯƠNG TÁC Co-27
+            // Chế độ A: Pin Li-ion & Siêu hợp kim (Co²⁺/Co³⁺ & Co⁰)
+            // Chế độ B: Sắc xanh Coban & Từ tính Curie cao (CoAl₂O₄ & ~1.115 °C)
+            // =========================================================================
+            const co27PeriodicCard = document.getElementById('co27PeriodicCard');
+            const cardZ27 = document.getElementById('cardZ27');
+            const cardModeBadge27 = document.getElementById('cardModeBadge27');
+            const cardSymbolCo27 = document.getElementById('cardSymbolCo27');
+            const cardSub27 = document.getElementById('cardSub27');
+            const cardMeta27 = document.getElementById('cardMeta27');
+            let isBatteryAlloyCard = true;
+
+            function toggleCo27CardMode() {
+                isBatteryAlloyCard = !isBatteryAlloyCard;
+                if (isBatteryAlloyCard) {
+                    co27PeriodicCard.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass border-2 border-sky-400/65 shadow-co27-sky transition-all duration-500 hover:scale-[1.02]';
+                    cardZ27.className = 'font-mono text-4xl font-extrabold text-sky-300 transition-colors';
+                    cardModeBadge27.className = 'inline-block px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-200 font-mono text-xs border border-sky-400/40 transition-all';
+                    cardModeBadge27.textContent = 'Chế độ A: Pin Li-ion & Siêu hợp kim';
+                    cardSymbolCo27.className = 'font-display text-8xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-sky-200 to-indigo-400 drop-shadow-[0_0_20px_rgba(56,189,248,0.65)] transition-all duration-500';
+                    cardSub27.className = 'text-xs font-mono text-sky-300 mt-1.5';
+                    cardSub27.textContent = 'Co²⁺/Co³⁺ & Co⁰ • Cathode Li-ion & Tuabin chịu nhiệt';
+                    cardMeta27.className = 'text-indigo-300 font-bold text-sm';
+                    cardMeta27.textContent = 'Co²⁺/Co³⁺ & Co⁰ • ⁵⁹Co';
+                } else {
+                    co27PeriodicCard.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass border-2 border-amber-400/65 shadow-co27-amber transition-all duration-500 hover:scale-[1.02]';
+                    cardZ27.className = 'font-mono text-4xl font-extrabold text-amber-300 transition-colors';
+                    cardModeBadge27.className = 'inline-block px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-200 font-mono text-xs border border-amber-400/40 transition-all';
+                    cardModeBadge27.textContent = 'Chế độ B: Sắc xanh Coban & Từ tính Curie cao';
+                    cardSymbolCo27.className = 'font-display text-8xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-amber-200 to-sky-400 drop-shadow-[0_0_20px_rgba(245,158,11,0.6)] transition-all duration-500';
+                    cardSub27.className = 'text-xs font-mono text-amber-300 mt-1.5';
+                    cardSub27.textContent = 'CoAl₂O₄ & ~1.115 °C • Xanh coban & Sắt từ cao';
+                    cardMeta27.className = 'text-amber-300 font-bold text-sm';
+                    cardMeta27.textContent = 'CoAl₂O₄ • Curie 1.115°C';
+                }
+            }
+
+            co27PeriodicCard.addEventListener('click', toggleCo27CardMode);
+            co27PeriodicCard.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleCo27CardMode();
+                }
+            });
+
+
+            // =========================================================================
+            // 2. MÔ HÌNH NGUYÊN TỬ ⁵⁹Co (27p + 32n, 4 LỚP VỎ K:2, L:8, M:15, N:2)
+            // =========================================================================
+            const atomCanvas = document.getElementById('co27AtomCanvas');
+            const aCtx = atomCanvas.getContext('2d');
+            const atomWrapper = document.getElementById('co27-atom-wrapper');
+
+            const co27PlayPauseBtn = document.getElementById('co27PlayPauseBtn');
+            const co27PlayPauseIcon = document.getElementById('co27PlayPauseIcon');
+            const co27PlayPauseText = document.getElementById('co27PlayPauseText');
+            const co27SpeedSlider = document.getElementById('co27SpeedSlider');
+            const co27SpeedValue = document.getElementById('co27SpeedValue');
+            const toggleCo27OrbitsBtn = document.getElementById('toggleCo27OrbitsBtn');
+            const toggleCo27OrbitsKnob = document.getElementById('toggleCo27OrbitsKnob');
+            const toggleCo27ValenceBtn = document.getElementById('toggleCo27ValenceBtn');
+            const toggleCo27ValenceKnob = document.getElementById('toggleCo27ValenceKnob');
+            const toggleCo273DBtn = document.getElementById('toggleCo273DBtn');
+            const co27ValenceHud = document.getElementById('co27ValenceHud');
+            const co27ShellDetail = document.getElementById('co27ShellDetail');
+
+            let co27AtomPlaying = true;
+            let co27Speed = 1.0;
+            let showCo27Orbits = true;
+            let showCo27Valence = true;
+            let co27Is3D = true;
+            let lastCo27AtomTs = 0;
+            let co27SimTime = 0;
+
+            // Phân bố electron Cobalt (Z = 27): K:2, L:8, M:15 (3s2 3p6 3d7), N:2 (4s2) = 27
+            const co27Shells = [
+                { name: 'K', count: 2,  radiusRatio: 0.22, speed: 2.30, tiltY: 0.44, angle: 0.22 },
+                { name: 'L', count: 8,  radiusRatio: 0.42, speed: 1.75, tiltY: 0.44, angle: -0.35 },
+                { name: 'M', count: 15, radiusRatio: 0.65, speed: 1.30, tiltY: 0.44, angle: 0.48 },
+                { name: 'N', count: 2,  radiusRatio: 0.88, speed: 0.90, tiltY: 0.44, angle: -0.18 }
+            ];
+
+            const coShellInfoMap = {
+                K: '<strong class="text-blue-300 font-mono">Lớp K (n=1 • 2 e⁻):</strong> Phân lớp <span class="font-mono text-white">1s²</span> bão hòa sát hạt nhân ⁵⁹Co (+27 proton).',
+                L: '<strong class="text-blue-300 font-mono">Lớp L (n=2 • 8 e⁻):</strong> Phân lớp <span class="font-mono text-white">2s² 2p⁶</span> bão hòa, chắn điện tích hạt nhân cho các lớp vỏ bên ngoài.',
+                M: '<strong class="text-amber-300 font-mono">Lớp M (n=3 • 15 e⁻):</strong> Gồm <span class="font-mono text-white">3s² 3p⁶ 3d⁷</span>; 7 electron ở phân lớp <span class="font-mono text-amber-300">3d⁷</span> góp phần tạo momen từ và màu sắc phức chất đặc trưng của Cobalt (nhấp hoặc di chuột vào K, L, M, N).',
+                N: '<strong class="text-teal-300 font-mono">Lớp N (n=4 • 2 e⁻):</strong> Phân lớp hóa trị ngoài cùng <span class="font-mono text-teal-300">4s²</span> tham gia liên kết kim loại và hình thành các trạng thái Co²⁺, Co³⁺.'
+            };
+
+            document.querySelectorAll('.co-shell-btn').forEach(btn => {
+                const key = btn.getAttribute('data-co-shell');
+                const showDetail = () => {
+                    if (coShellInfoMap[key]) {
+                        co27ShellDetail.innerHTML = coShellInfoMap[key];
+                    }
+                };
+                btn.addEventListener('click', showDetail);
+                btn.addEventListener('mouseenter', showDetail);
+            });
+
+            // Hạt nhân Co-59: 27 proton + 32 neutron = 59 nucleon
+            const co27Nucleons = [];
+            const totalCo27Nucleons = 59;
+            for (let i = 0; i < totalCo27Nucleons; i++) {
+                const phi = Math.acos(1 - 2 * (i + 0.5) / totalCo27Nucleons);
+                const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+                const rLayer = Math.cbrt((i + 1) / totalCo27Nucleons);
+                co27Nucleons.push({
+                    x: Math.sin(phi) * Math.cos(theta) * rLayer,
+                    y: Math.sin(phi) * Math.sin(theta) * rLayer,
+                    z: Math.cos(phi) * rLayer,
+                    isProton: i < 27,
+                    phase: i * 0.59
+                });
+            }
+            for (let i = co27Nucleons.length - 1; i > 0; i--) {
+                const j = (i * 27 + 7) % (i + 1);
+                const tmp = co27Nucleons[i].isProton;
+                co27Nucleons[i].isProton = co27Nucleons[j].isProton;
+                co27Nucleons[j].isProton = tmp;
+            }
+
+            const co27Pulses = [];
+
+            function resizeCo27AtomCanvas() {
+                const rect = atomWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                atomCanvas.width = rect.width * dpr;
+                atomCanvas.height = rect.height * dpr;
+                aCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeCo27AtomCanvas);
+            resizeCo27AtomCanvas();
+
+            co27PlayPauseBtn.addEventListener('click', () => {
+                co27AtomPlaying = !co27AtomPlaying;
+                co27PlayPauseIcon.setAttribute('data-lucide', co27AtomPlaying ? 'pause' : 'play');
+                co27PlayPauseText.textContent = co27AtomPlaying ? 'Tạm dừng' : 'Tiếp tục';
+                if (window.lucide) window.lucide.createIcons();
+            });
+
+            co27SpeedSlider.addEventListener('input', (e) => {
+                co27Speed = parseFloat(e.target.value);
+                co27SpeedValue.textContent = co27Speed.toFixed(1) + 'x';
+            });
+
+            toggleCo27OrbitsBtn.addEventListener('click', () => {
+                showCo27Orbits = !showCo27Orbits;
+                toggleCo27OrbitsBtn.setAttribute('aria-pressed', showCo27Orbits);
+                toggleCo27OrbitsBtn.classList.toggle('bg-sky-400', showCo27Orbits);
+                toggleCo27OrbitsBtn.classList.toggle('bg-slate-700', !showCo27Orbits);
+                toggleCo27OrbitsKnob.classList.toggle('translate-x-5', showCo27Orbits);
+                toggleCo27OrbitsKnob.classList.toggle('translate-x-0', !showCo27Orbits);
+            });
+
+            toggleCo27ValenceBtn.addEventListener('click', () => {
+                showCo27Valence = !showCo27Valence;
+                toggleCo27ValenceBtn.setAttribute('aria-pressed', showCo27Valence);
+                toggleCo27ValenceBtn.classList.toggle('bg-amber-400', showCo27Valence);
+                toggleCo27ValenceBtn.classList.toggle('bg-slate-700', !showCo27Valence);
+                toggleCo27ValenceKnob.classList.toggle('translate-x-5', showCo27Valence);
+                toggleCo27ValenceKnob.classList.toggle('translate-x-0', !showCo27Valence);
+                co27ValenceHud.textContent = showCo27Valence
+                    ? 'HÓA TRỊ 3d⁷ 4s², SPIN & PHOTON: ĐANG BẬT'
+                    : 'HÓA TRỊ 3d⁷ 4s², SPIN & PHOTON: ĐÃ TẮT';
+                co27ValenceHud.className = showCo27Valence ? 'text-amber-300' : 'text-slate-500';
+            });
+
+            toggleCo273DBtn.addEventListener('click', () => {
+                co27Is3D = !co27Is3D;
+                toggleCo273DBtn.textContent = co27Is3D ? 'Góc nhìn: 3D' : 'Góc nhìn: 2D';
+            });
+
+            function renderCo27Atom(timestamp) {
+                if (!lastCo27AtomTs) lastCo27AtomTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastCo27AtomTs) / 1000);
+                lastCo27AtomTs = timestamp;
+                if (co27AtomPlaying) {
+                    co27SimTime += dt * co27Speed;
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.45;
+
+                aCtx.clearRect(0, 0, width, height);
+
+                // Hiệu ứng hóa trị, spin & photon cho phân lớp 3d⁷ và lớp ngoài 4s²
+                if (showCo27Valence) {
+                    const pulse = 0.85 + 0.15 * Math.sin(timestamp * 0.0036);
+                    const aura = aCtx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.94);
+                    aura.addColorStop(0, `rgba(56, 189, 248, ${0.19 * pulse})`);
+                    aura.addColorStop(0.55, `rgba(129, 140, 248, ${0.12 * pulse})`);
+                    aura.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                    aCtx.fillStyle = aura;
+                    aCtx.fillRect(0, 0, width, height);
+
+                    if (co27AtomPlaying && Math.random() < 0.08 * Math.min(2, co27Speed)) {
+                        const ang = Math.random() * Math.PI * 2;
+                        co27Pulses.push({
+                            x: cx + Math.cos(ang) * maxR * 0.65,
+                            y: cy + Math.sin(ang) * maxR * 0.65 * (co27Is3D ? 0.44 : 1),
+                            vx: Math.cos(ang) * 130,
+                            vy: Math.sin(ang) * 130,
+                            angle: ang,
+                            life: 1.0,
+                            phase: 0,
+                            isSky: Math.random() > 0.45
+                        });
+                    }
+                }
+
+                for (let i = co27Pulses.length - 1; i >= 0; i--) {
+                    const p = co27Pulses[i];
+                    if (co27AtomPlaying) {
+                        p.x += p.vx * dt;
+                        p.y += p.vy * dt;
+                        p.life -= dt * 0.95;
+                        p.phase += dt * 22;
+                    }
+                    if (p.life <= 0) {
+                        co27Pulses.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.translate(p.x, p.y);
+                    aCtx.rotate(p.angle);
+                    aCtx.beginPath();
+                    for (let wx = -12; wx <= 12; wx += 2) {
+                        const wy = Math.sin(wx * 0.45 - p.phase) * 3.5;
+                        if (wx === -12) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = p.isSky
+                        ? `rgba(56, 189, 248, ${p.life})`
+                        : `rgba(251, 191, 36, ${p.life})`;
+                    aCtx.lineWidth = 2;
+                    aCtx.shadowBlur = 10;
+                    aCtx.shadowColor = p.isSky ? '#38bdf8' : '#fbbf24';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                const drawList = [];
+
+                co27Shells.forEach((shell, sIdx) => {
+                    const r = maxR * shell.radiusRatio;
+                    const tiltY = co27Is3D ? shell.tiltY : 1.0;
+                    const rot = co27Is3D ? shell.angle : 0;
+
+                    if (showCo27Orbits) {
+                        aCtx.save();
+                        aCtx.translate(cx, cy);
+                        aCtx.rotate(rot);
+                        aCtx.scale(1, tiltY);
+                        aCtx.beginPath();
+                        aCtx.arc(0, 0, r, 0, Math.PI * 2);
+                        aCtx.strokeStyle = (sIdx === 2 || sIdx === 3)
+                            ? 'rgba(251, 191, 36, 0.36)'
+                            : 'rgba(148, 163, 184, 0.18)';
+                        aCtx.lineWidth = (sIdx === 2 || sIdx === 3) ? 1.5 : 1;
+                        aCtx.stroke();
+                        aCtx.restore();
+                    }
+
+                    const dir = sIdx % 2 === 0 ? 1 : -1;
+                    for (let e = 0; e < shell.count; e++) {
+                        const baseAngle = (e / shell.count) * Math.PI * 2;
+                        const theta = baseAngle + co27SimTime * shell.speed * dir;
+
+                        const lx = Math.cos(theta) * r;
+                        const ly = Math.sin(theta) * r * tiltY;
+                        const rx = lx * Math.cos(rot) - ly * Math.sin(rot);
+                        const ry = lx * Math.sin(rot) + ly * Math.cos(rot);
+                        const zDepth = co27Is3D ? Math.sin(theta) * r : 4;
+
+                        // Làm nổi bật 7 electron phân lớp 3d⁷ trên lớp M (e < 7) và 2 electron 4s² trên lớp N (sIdx === 3)
+                        const is3d7 = sIdx === 2 && e < 7;
+                        const is4s2 = sIdx === 3;
+
+                        drawList.push({
+                            type: 'electron',
+                            x: cx + rx,
+                            y: cy + ry,
+                            z: zDepth,
+                            is3d7,
+                            is4s2
+                        });
+                    }
+                });
+
+                // Hạt nhân Co-59 dao động nhẹ tại tâm
+                const vibAmp = co27AtomPlaying ? 1.2 : 0;
+                const nVibX = Math.sin(timestamp * 0.025) * vibAmp;
+                const nVibY = Math.cos(timestamp * 0.030) * vibAmp;
+                drawList.push({
+                    type: 'nucleus',
+                    x: cx + nVibX,
+                    y: cy + nVibY,
+                    z: 0,
+                    radius: Math.max(16, maxR * 0.105)
+                });
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                drawList.forEach(item => {
+                    if (item.type === 'nucleus') {
+                        const nGlow = aCtx.createRadialGradient(item.x, item.y, 2, item.x, item.y, item.radius * 2.2);
+                        nGlow.addColorStop(0, 'rgba(56, 189, 248, 0.52)');
+                        nGlow.addColorStop(0.55, 'rgba(129, 140, 248, 0.24)');
+                        nGlow.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                        aCtx.fillStyle = nGlow;
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, item.radius * 2.2, 0, Math.PI * 2);
+                        aCtx.fill();
+
+                        const rotNuc = co27SimTime * 0.5;
+                        const sortedNuc = co27Nucleons.map(n => {
+                            const nx = n.x * Math.cos(rotNuc) - n.z * Math.sin(rotNuc);
+                            const nz = n.x * Math.sin(rotNuc) + n.z * Math.cos(rotNuc);
+                            return { ...n, rx: nx, rz: nz };
+                        }).sort((a, b) => a.rz - b.rz);
+
+                        sortedNuc.forEach(n => {
+                            const jx = Math.sin(timestamp * 0.02 + n.phase) * (vibAmp * 0.45);
+                            const jy = Math.cos(timestamp * 0.023 + n.phase) * (vibAmp * 0.45);
+                            const px = item.x + n.rx * item.radius + jx;
+                            const py = item.y + n.y * item.radius + jy;
+                            const pSize = Math.max(2.4, item.radius * 0.23);
+
+                            aCtx.beginPath();
+                            aCtx.arc(px, py, pSize, 0, Math.PI * 2);
+                            if (n.isProton) {
+                                aCtx.fillStyle = n.rz > 0 ? '#38bdf8' : '#1d4ed8';
+                            } else {
+                                aCtx.fillStyle = n.rz > 0 ? '#e2e8f0' : '#64748b';
+                            }
+                            aCtx.fill();
+                        });
+                    } else {
+                        const scale = co27Is3D ? (1 + (item.z / maxR) * 0.22) : 1;
+                        const highlight = showCo27Valence && (item.is3d7 || item.is4s2);
+                        const eRad = Math.max(2.6, (highlight ? 4.4 : 3.2) * scale);
+
+                        if (highlight) {
+                            aCtx.shadowBlur = 13;
+                            aCtx.shadowColor = item.is4s2 ? '#38bdf8' : '#fbbf24';
+                            aCtx.fillStyle = item.is4s2 ? '#bae6fd' : '#fde68a';
+                        } else {
+                            aCtx.shadowBlur = 6;
+                            aCtx.shadowColor = '#60a5fa';
+                            aCtx.fillStyle = '#bfdbfe';
+                        }
+
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, eRad, 0, Math.PI * 2);
+                        aCtx.fill();
+                        aCtx.shadowBlur = 0;
+                    }
+                });
+
+                requestAnimationFrame(renderCo27Atom);
+            }
+            requestAnimationFrame(renderCo27Atom);
+
+
+            // =========================================================================
+            // 3. TRẠNG THÁI OXI HÓA (Co⁰, Co²⁺, Co³⁺) & BIỂU ĐỒ QUANG PHỔ (400–750 nm)
+            // =========================================================================
+            const btnCoState0 = document.getElementById('btnCoState0');
+            const btnCoState2 = document.getElementById('btnCoState2');
+            const btnCoState3 = document.getElementById('btnCoState3');
+            const coStateSwatch = document.getElementById('coStateSwatch');
+            const coStateBadge = document.getElementById('coStateBadge');
+            const coStateTitle = document.getElementById('coStateTitle');
+            const coStateDesc = document.getElementById('coStateDesc');
+            const coStateHighlight = document.getElementById('coStateHighlight');
+            const coStateNote = document.getElementById('coStateNote');
+            const coSpecHoverReadout = document.getElementById('coSpecHoverReadout');
+            const coSpecModeTag = document.getElementById('coSpecModeTag');
+            const coCurveLegend = document.getElementById('coCurveLegend');
+            const coSpecCanvas = document.getElementById('coSpectrumCanvas');
+            const sCtx = coSpecCanvas.getContext('2d');
+
+            let activeCoState = 'Co2'; // 'Co0' | 'Co2' | 'Co3'
+            let coHoverWl = 580;
+
+            function syncCoStateButtons() {
+                btnCoState0.className = activeCoState === 'Co0'
+                    ? 'px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-slate-200 text-slate-950 transition-all cursor-pointer'
+                    : 'px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-slate-200 hover:text-white transition-all cursor-pointer';
+
+                btnCoState2.className = activeCoState === 'Co2'
+                    ? 'px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer';
+
+                btnCoState3.className = activeCoState === 'Co3'
+                    ? 'px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-4 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+            }
+
+            btnCoState0.addEventListener('click', () => {
+                activeCoState = 'Co0';
+                syncCoStateButtons();
+                coStateSwatch.className = 'w-6 h-6 rounded-full bg-slate-200 shadow-[0_0_16px_rgba(226,232,240,0.8)] flex-shrink-0 transition-all';
+                coStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-500/15 border border-slate-400/40 text-slate-200 font-mono text-xs font-bold';
+                coStateBadge.textContent = 'Co⁰ • Kim loại sắt từ [Ar] 3d⁷ 4s² (T_C ≈ 1.115 °C)';
+                coStateTitle.textContent = 'Co⁰ — Kim Loại Sắt Từ, Siêu Hợp Kim Chịu Nhiệt & Nam Châm';
+                coStateDesc.innerHTML = 'Kim loại nguyên tố <strong class="text-white">Co⁰</strong> có cấu hình <strong class="font-mono text-sky-300">[Ar] 3d⁷ 4s²</strong>, tính <strong class="text-amber-300">sắt từ với điểm Curie cao (~1.115 °C)</strong> và là nền tảng của siêu hợp kim chịu nhiệt, nam châm <strong class="font-mono text-indigo-300">SmCo</strong> và hợp kim cứng.';
+                coStateHighlight.textContent = 'Phản xạ kim loại rộng (400–750 nm) • Sắt từ tới ~1.115 °C';
+                coStateNote.textContent = 'Kim loại Co⁰ giữ trật tự sắt từ ở nhiệt độ cao hơn nhiều kim loại chuyển tiếp khác.';
+                coSpecModeTag.textContent = 'Phổ Co⁰ (Kim loại sắt từ)';
+                coCurveLegend.textContent = '● Đường liền: Độ phản xạ quang học tương đối (Co⁰)';
+                coCurveLegend.className = 'text-slate-200 font-bold';
+                drawCoSpectrumChart();
+            });
+
+            btnCoState2.addEventListener('click', () => {
+                activeCoState = 'Co2';
+                syncCoStateButtons();
+                coStateSwatch.className = 'w-6 h-6 rounded-full bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)] flex-shrink-0 transition-all';
+                coStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold';
+                coStateBadge.textContent = 'Co²⁺ (3d⁷) • Hồng nhạt bát diện / Xanh lam tứ diện & CoAl₂O₄';
+                coStateTitle.textContent = 'Co²⁺ — Hồng Nhạt Bát Diện [Co(H₂O)₆]²⁺ Hoặc Xanh Lam Sâu Tứ Diện / Xanh Coban (~510–650 nm)';
+                coStateDesc.innerHTML = 'Ion <strong class="text-sky-300">Co²⁺ (3d⁷)</strong> đổi màu theo hình học phối trí: phức bát diện ngậm nước <strong class="font-mono text-rose-300">[Co(H₂O)₆]²⁺</strong> thường có sắc hồng nhạt (hấp thụ quanh ~510 nm), trong khi cấu trúc tứ diện hoặc men/thủy tinh <strong class="font-mono text-indigo-300">CoAl₂O₄</strong> có dải hấp thụ <strong class="text-amber-300">d–d</strong> rộng quanh <strong class="text-sky-300">~510–650 nm</strong> làm nổi bật sắc xanh lam sâu.';
+                coStateHighlight.textContent = 'Chuyển dịch d–d của Co²⁺ (~510–650 nm) & sắc xanh coban';
+                coStateNote.textContent = 'Sự thay đổi phối tử và hình học phối trí làm biến đổi cường độ và vị trí dải hấp thụ d–d.';
+                coSpecModeTag.textContent = 'Phổ Co²⁺ (~510–650 nm d–d)';
+                coCurveLegend.textContent = '● Đường liền: Hấp thụ d–d của Co²⁺ (~510–650 nm) & sắc xanh coban';
+                coCurveLegend.className = 'text-sky-300 font-bold';
+                drawCoSpectrumChart();
+            });
+
+            btnCoState3.addEventListener('click', () => {
+                activeCoState = 'Co3';
+                syncCoStateButtons();
+                coStateSwatch.className = 'w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.8)] flex-shrink-0 transition-all';
+                coStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold';
+                coStateBadge.textContent = 'Co³⁺ (3d⁶) • Phức chất bền / Pin cathode & Vitamin B₁₂';
+                coStateTitle.textContent = 'Co³⁺ — Phức Chất Bền Vững, Cực Dương Pin (Cathode) & Vitamin B₁₂';
+                coStateDesc.innerHTML = 'Trạng thái <strong class="text-amber-300">Co³⁺ (3d⁶)</strong> tạo nên các phức chất phối trí bền vững (như <strong class="font-mono text-indigo-300">[Co(NH₃)₆]³⁺</strong>), tham gia quá trình oxi hóa khử trên <strong class="text-sky-300">cực dương pin cathode</strong> và là nguyên tử trung tâm trong nhân corrin của <strong class="text-amber-200">vitamin B₁₂</strong>.';
+                coStateHighlight.textContent = 'Chuyển dịch d–d & điện tích vùng ~450–520 nm • Phức bền & pin cathode';
+                coStateNote.textContent = 'Cấu hình d⁶ spin thấp trong nhiều phức Co³⁺ mang lại độ trơ động học và độ bền phối trí cao.';
+                coSpecModeTag.textContent = 'Hấp thụ Co³⁺ (Phức bền / Pin)';
+                coCurveLegend.textContent = '● Đường liền: Độ hấp thụ chuyển dịch d–d / LMCT (Co³⁺)';
+                coCurveLegend.className = 'text-amber-300 font-bold';
+                drawCoSpectrumChart();
+            });
+
+            function getCoColorName(wl) {
+                if (wl < 450) return 'Tím';
+                if (wl < 495) return 'Xanh lam';
+                if (wl < 570) return 'Xanh lục';
+                if (wl < 590) return 'Vàng';
+                if (wl < 625) return 'Cam';
+                return 'Đỏ';
+            }
+
+            function getCoSpectralCurve(wl) {
+                if (activeCoState === 'Co0') {
+                    return Math.min(1, 0.78 + 0.06 * Math.sin((wl - 480) * 0.013));
+                } else if (activeCoState === 'Co2') {
+                    // Dải hấp thụ d-d liên quan đến Co2+ (~510–650 nm: bát diện ~515 nm và tứ diện/xanh coban ~585–640 nm)
+                    const octPeak = 0.62 * Math.exp(-Math.pow((wl - 515) / 28, 2));
+                    const tetPeak1 = 0.84 * Math.exp(-Math.pow((wl - 585) / 22, 2));
+                    const tetPeak2 = 0.94 * Math.exp(-Math.pow((wl - 625) / 24, 2));
+                    return Math.min(1, 0.08 + octPeak + tetPeak1 + tetPeak2);
+                } else {
+                    // Co3+ (3d6): dải hấp thụ d-d / LMCT ở bước sóng ngắn hơn (~475 nm)
+                    return Math.min(1, 0.08 + 0.84 * Math.exp(-Math.pow((wl - 475) / 42, 2)));
+                }
+            }
+
+            function drawCoSpectrumChart() {
+                const dpr = window.devicePixelRatio || 1;
+                const rect = coSpecCanvas.getBoundingClientRect();
+                const width = rect.width || coSpecCanvas.parentElement.clientWidth - 32;
+                const height = rect.height || 240;
+                coSpecCanvas.width = width * dpr;
+                coSpecCanvas.height = height * dpr;
+                sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                sCtx.clearRect(0, 0, width, height);
+
+                const padL = 36;
+                const padR = 16;
+                const padT = 16;
+                const padB = 34;
+                const plotW = Math.max(40, width - padL - padR);
+                const plotH = Math.max(40, height - padT - padB);
+
+                const minWl = 400;
+                const maxWl = 750;
+                const spanWl = maxWl - minWl;
+
+                // Dải màu khả kiến dưới trục X
+                const visGrad = sCtx.createLinearGradient(padL, 0, padL + plotW, 0);
+                visGrad.addColorStop(0.00, '#8b5cf6');
+                visGrad.addColorStop(0.22, '#3b82f6');
+                visGrad.addColorStop(0.45, '#10b981');
+                visGrad.addColorStop(0.56, '#eab308');
+                visGrad.addColorStop(0.66, '#f97316');
+                visGrad.addColorStop(1.00, '#ef4444');
+
+                sCtx.fillStyle = visGrad;
+                sCtx.globalAlpha = 0.65;
+                sCtx.fillRect(padL, padT + plotH + 4, plotW, 7);
+                sCtx.globalAlpha = 1;
+
+                sCtx.font = '10px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'center';
+                [400, 450, 510, 580, 625, 650, 700, 750].forEach(wl => {
+                    const x = padL + ((wl - minWl) / spanWl) * plotW;
+                    const isCo2Range = activeCoState === 'Co2' && wl >= 510 && wl <= 650;
+                    sCtx.fillStyle = isCo2Range ? '#38bdf8' : '#94a3b8';
+                    sCtx.fillText(`${wl}`, x, padT + plotH + 23);
+
+                    sCtx.beginPath();
+                    sCtx.moveTo(x, padT);
+                    sCtx.lineTo(x, padT + plotH);
+                    sCtx.strokeStyle = isCo2Range ? 'rgba(56, 189, 248, 0.25)' : 'rgba(71, 85, 105, 0.22)';
+                    sCtx.stroke();
+                });
+
+                const strokeCol = activeCoState === 'Co0'
+                    ? '#e2e8f0'
+                    : (activeCoState === 'Co2' ? '#38bdf8' : '#fbbf24');
+                const fillCol = activeCoState === 'Co0'
+                    ? 'rgba(226, 232, 240, 0.16)'
+                    : (activeCoState === 'Co2' ? 'rgba(56, 189, 248, 0.24)' : 'rgba(251, 191, 36, 0.20)');
+
+                sCtx.beginPath();
+                sCtx.moveTo(padL, padT + plotH);
+                for (let px = 0; px <= plotW; px++) {
+                    const wl = minWl + (px / plotW) * spanWl;
+                    const y = padT + plotH * (1 - getCoSpectralCurve(wl));
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.lineTo(padL + plotW, padT + plotH);
+                sCtx.closePath();
+                sCtx.fillStyle = fillCol;
+                sCtx.fill();
+
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const wl = minWl + (px / plotW) * spanWl;
+                    const y = padT + plotH * (1 - getCoSpectralCurve(wl));
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 2.5;
+                sCtx.stroke();
+
+                // Điểm tương tác khi di chuột (hover)
+                const hx = padL + ((coHoverWl - minWl) / spanWl) * plotW;
+                const val = getCoSpectralCurve(coHoverWl);
+                const hy = padT + plotH * (1 - val);
+
+                sCtx.strokeStyle = 'rgba(248, 250, 252, 0.35)';
+                sCtx.setLineDash([3, 3]);
+                sCtx.beginPath();
+                sCtx.moveTo(hx, padT);
+                sCtx.lineTo(hx, padT + plotH);
+                sCtx.stroke();
+                sCtx.setLineDash([]);
+
+                sCtx.beginPath();
+                sCtx.arc(hx, hy, 4.5, 0, Math.PI * 2);
+                sCtx.fillStyle = strokeCol;
+                sCtx.fill();
+
+                const metricLabel = activeCoState === 'Co0' ? 'Phản xạ' : 'Hấp thụ';
+                let explain = '';
+                if (activeCoState === 'Co2' && coHoverWl >= 510 && coHoverWl <= 650) {
+                    explain = 'Vùng hấp thụ d–d (~510–650 nm) của Co²⁺ (bát diện hồng nhạt / tứ diện & xanh coban)';
+                } else if (activeCoState === 'Co2' && coHoverWl < 495) {
+                    explain = 'Vùng xanh lam ít bị hấp thụ mạnh hơn, góp phần tạo sắc xanh coban';
+                } else if (activeCoState === 'Co3') {
+                    explain = 'Dải chuyển dịch d–d / LMCT đặc trưng của phức Co³⁺ (3d⁶)';
+                } else {
+                    explain = 'Ánh phản xạ kim loại Co⁰ trên phổ khả kiến';
+                }
+
+                coSpecHoverReadout.textContent =
+                    `${Math.round(coHoverWl)} nm (${getCoColorName(coHoverWl)}) • ${metricLabel}: ${Math.round(val * 100)}% • ${explain}`;
+            }
+
+            coSpecCanvas.addEventListener('mousemove', (e) => {
+                const rect = coSpecCanvas.getBoundingClientRect();
+                const padL = 36;
+                const padR = 16;
+                const plotW = Math.max(40, rect.width - padL - padR);
+                const relX = Math.min(1, Math.max(0, (e.clientX - rect.left - padL) / plotW));
+                coHoverWl = 400 + relX * 350;
+                drawCoSpectrumChart();
+            });
+
+            coSpecCanvas.addEventListener('mouseleave', () => {
+                coHoverWl = 580;
+                drawCoSpectrumChart();
+            });
+
+            window.addEventListener('resize', drawCoSpectrumChart);
+            drawCoSpectrumChart();
+
+
+            // =========================================================================
+            // 4. PHÒNG THÍ NGHIỆM (CHẾ ĐỘ A: PIN LI-ION | CHẾ ĐỘ B: CURIE ~1.115 °C & SIÊU HỢP KIM)
+            // =========================================================================
+            const btnCoLabA = document.getElementById('btnCoLabA');
+            const btnCoLabB = document.getElementById('btnCoLabB');
+            const liIonCoPanel = document.getElementById('liIonCoPanel');
+            const coCurieAlloyPanel = document.getElementById('coCurieAlloyPanel');
+            const co27LabNoteCard = document.getElementById('co27LabNoteCard');
+            const co27LabLeftTag = document.getElementById('co27LabLeftTag');
+            const co27LabRightTag = document.getElementById('co27LabRightTag');
+
+            const coCathodeRatioSlider = document.getElementById('coCathodeRatioSlider');
+            const coCathodeRatioValue = document.getElementById('coCathodeRatioValue');
+            const chargeRateTempSlider = document.getElementById('chargeRateTempSlider');
+            const chargeRateTempValue = document.getElementById('chargeRateTempValue');
+            const cathodeStabilityText = document.getElementById('cathodeStabilityText');
+            const cathodeEfficiencyText = document.getElementById('cathodeEfficiencyText');
+
+            const coTempSlider = document.getElementById('coTempSlider');
+            const coTempValue = document.getElementById('coTempValue');
+            const coCurieStateText = document.getElementById('coCurieStateText');
+            const coSuperalloyStrengthText = document.getElementById('coSuperalloyStrengthText');
+            const coCurieExplainText = document.getElementById('coCurieExplainText');
+
+            const co27LabCanvas = document.getElementById('co27LabCanvas');
+            const lCtx = co27LabCanvas.getContext('2d');
+            const co27LabWrapper = document.getElementById('co27-lab-canvas-wrapper');
+
+            let currentCo27LabMode = 'battery'; // 'battery' | 'curie'
+            let socPct = 65;                   // 5 .. 100% SoC
+            let loadCurrentPct = 50;           // 5 .. 100% tải dòng
+            let coTempC = 25;                  // 25 .. 1250 °C
+
+            function computeLiIonMetrics() {
+                const socFactor = socPct / 100;
+                const loadFactor = loadCurrentPct / 100;
+                const volt = (3.55 + socFactor * 0.42 - loadFactor * 0.14).toFixed(2).replace('.', ',');
+                const estTempC = (25 + loadFactor * 28 + socFactor * 9).toFixed(1).replace('.', ',');
+
+                const stressIndex = loadFactor * (0.5 + 0.5 * socFactor);
+                let stability = 'Ổn định tốt';
+                if (stressIndex > 0.72) stability = 'Tải/nhiệt cao (cần tản nhiệt)';
+                else if (stressIndex > 0.44) stability = 'Ổn định khá';
+
+                return { volt, estTempC, stability, stressIndex, socFactor, loadFactor };
+            }
+
+            function computeCoCurieMetrics() {
+                const tc = 1115;
+                if (coTempC < tc) {
+                    const ratio = Math.max(0, 1 - Math.pow((coTempC - 25) / (tc - 25), 1.45));
+                    const magPct = Math.max(8, Math.round(ratio * 98));
+                    const strength = coTempC > 950 ? 'Cao (vùng nhiệt cực cao)' : 'Rất cao (chịu nhiệt tốt)';
+                    return {
+                        isFerromagnetic: true,
+                        magPct,
+                        stateLabel: `SẮT TỪ ĐỊNH HƯỚNG (T < ~1.115 °C • ~${magPct}%)`,
+                        strengthLabel: strength,
+                        explain: 'Cobalt có điểm Curie cao (~1.115 °C), giữ định hướng spin sắt từ ở nhiệt độ cao hơn nhiều kim loại khác, trong khi siêu hợp kim nền Co duy trì độ bền cơ nhiệt ấn tượng.'
+                    };
+                } else {
+                    const over = Math.min(1, (coTempC - tc) / 135);
+                    const magPct = Math.max(1, Math.round(4 * (1 - over * 0.7)));
+                    return {
+                        isFerromagnetic: false,
+                        magPct,
+                        stateLabel: `MẤT TRẬT TỰ SẮT TỪ (T ≥ ~1.115 °C • ~${magPct}%)`,
+                        strengthLabel: 'Bền cơ nhiệt (dải siêu hợp kim)',
+                        explain: 'Vượt qua điểm Curie (~1.115 °C), dao động nhiệt làm mất định hướng sắt từ liên kết, trong khi siêu hợp kim nền Co vẫn giữ khả năng chịu nhiệt đặc trưng.'
+                    };
+                }
+            }
+
+            function updateCo27LabReadouts() {
+                coCathodeRatioValue.textContent = `${socPct}%`;
+                chargeRateTempValue.textContent = `${loadCurrentPct}%`;
+
+                const { volt, estTempC, stability } = computeLiIonMetrics();
+                cathodeStabilityText.textContent = stability;
+                cathodeEfficiencyText.textContent = `~${volt} V • ~${estTempC} °C`;
+
+                coTempValue.textContent = `${coTempC} °C`;
+                const cInfo = computeCoCurieMetrics();
+                coCurieStateText.textContent = cInfo.stateLabel;
+                coCurieStateText.className = cInfo.isFerromagnetic
+                    ? 'text-sky-300 font-bold'
+                    : 'text-amber-400 font-bold';
+                coSuperalloyStrengthText.textContent = cInfo.strengthLabel;
+                coCurieExplainText.textContent = cInfo.explain;
+            }
+
+            btnCoLabA.addEventListener('click', () => {
+                currentCo27LabMode = 'battery';
+                btnCoLabA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 shadow-co27-sky transition-all cursor-pointer';
+                btnCoLabB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+                liIonCoPanel.classList.remove('hidden');
+                coCurieAlloyPanel.classList.add('hidden');
+                co27LabNoteCard.innerHTML = '<strong class="text-sky-300">Cực dương chứa Cobalt trong pin Li-ion:</strong> Khung oxit lớp chứa coban hỗ trợ chuyển dịch ion Li⁺ thuận nghịch khi sạc/xả; tăng mức sạc SoC cao kết hợp tải dòng lớn làm tăng dòng ion và nhiệt độ cell cần được quản lý an toàn.';
+                co27LabLeftTag.textContent = 'CHẾ ĐỘ A: PIN LI-ION & CATHODE Co';
+                co27LabLeftTag.className = 'text-sky-300';
+                co27LabRightTag.textContent = 'CẤU TRÚC LỚP, Li⁺ & ỔN ĐỊNH NHIỆT';
+            });
+
+            btnCoLabB.addEventListener('click', () => {
+                currentCo27LabMode = 'curie';
+                btnCoLabB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 shadow-co27-amber transition-all cursor-pointer';
+                btnCoLabA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer';
+                coCurieAlloyPanel.classList.remove('hidden');
+                liIonCoPanel.classList.add('hidden');
+                co27LabNoteCard.innerHTML = '<strong class="text-amber-300">Điểm Curie ~1.115 °C &amp; Siêu hợp kim Cobalt:</strong> Nhờ điểm Curie cao (~1.115 °C) và độ bền nhiệt tốt, Cobalt cùng siêu hợp kim nền Co được nghiên cứu và ứng dụng trong môi trường nhiệt độ cao.';
+                co27LabLeftTag.textContent = 'CHẾ ĐỘ B: CURIE ~1.115 °C & SIÊU HỢP KIM';
+                co27LabLeftTag.className = 'text-amber-300';
+                co27LabRightTag.textContent = 'ĐỊNH HƯỚNG SPIN TỪ & ĐỘ BỀN NHIỆT (25–1.250 °C)';
+            });
+
+            coCathodeRatioSlider.addEventListener('input', (e) => {
+                socPct = parseInt(e.target.value, 10);
+                updateCo27LabReadouts();
+            });
+            chargeRateTempSlider.addEventListener('input', (e) => {
+                loadCurrentPct = parseInt(e.target.value, 10);
+                updateCo27LabReadouts();
+            });
+            coTempSlider.addEventListener('input', (e) => {
+                coTempC = parseInt(e.target.value, 10);
+                updateCo27LabReadouts();
+            });
+
+            function resizeCo27LabCanvas() {
+                const rect = co27LabWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                co27LabCanvas.width = rect.width * dpr;
+                co27LabCanvas.height = rect.height * dpr;
+                lCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeCo27LabCanvas);
+            resizeCo27LabCanvas();
+
+            const liIons = [];
+            for (let i = 0; i < 10; i++) {
+                liIons.push({ t: i / 10, lane: i % 3 });
+            }
+
+            function renderCo27Lab(timestamp) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = co27LabCanvas.width / dpr;
+                const height = co27LabCanvas.height / dpr;
+                if (width === 0 || height === 0) {
+                    requestAnimationFrame(renderCo27Lab);
+                    return;
+                }
+
+                lCtx.clearRect(0, 0, width, height);
+
+                if (currentCo27LabMode === 'battery') {
+                    // Mô phỏng cấu trúc lớp cathode Co, dòng ion Li+ & điện áp/nhiệt độ cell
+                    const { volt, estTempC, stability, stressIndex, socFactor } = computeLiIonMetrics();
+                    const padX = 24;
+                    const topY = 24;
+                    const blockH = Math.max(150, height - 74);
+                    const sideW = Math.max(96, (width - padX * 2) * 0.28);
+                    const cathodeX = width - padX - sideW;
+                    const sepX1 = padX + sideW;
+                    const sepX2 = cathodeX;
+
+                    // Cực âm (bên trái)
+                    lCtx.fillStyle = 'rgba(129, 140, 248, 0.14)';
+                    lCtx.strokeStyle = 'rgba(129, 140, 248, 0.45)';
+                    lCtx.lineWidth = 1.5;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, sideW, blockH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Vùng chất điện ly trung gian
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.65)';
+                    lCtx.fillRect(sepX1, topY, Math.max(20, sepX2 - sepX1), blockH);
+
+                    // Cực dương chứa Cobalt (bên phải) với các lớp oxit
+                    lCtx.fillStyle = 'rgba(56, 189, 248, 0.16)';
+                    lCtx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(cathodeX, topY, sideW, blockH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Các lớp cấu trúc cathode Co (mức sạc SoC hiển thị qua vạch mức)
+                    const layers = 4;
+                    for (let l = 1; l < layers; l++) {
+                        const ly = topY + (l / layers) * blockH;
+                        lCtx.strokeStyle = stressIndex > 0.72
+                            ? 'rgba(251, 191, 36, 0.5)'
+                            : 'rgba(125, 211, 252, 0.35)';
+                        lCtx.beginPath();
+                        lCtx.moveTo(cathodeX + 8, ly);
+                        lCtx.lineTo(cathodeX + sideW - 8, ly);
+                        lCtx.stroke();
+                    }
+
+                    // Cột chỉ báo SoC bên trong cathode
+                    const fillH = Math.max(8, (blockH - 48) * socFactor);
+                    lCtx.fillStyle = 'rgba(56, 189, 248, 0.25)';
+                    lCtx.fillRect(cathodeX + 10, topY + blockH - 10 - fillH, sideW - 20, fillH);
+
+                    // Dòng ion Li+ di chuyển giữa hai cực theo tải dòng
+                    const ionSpeed = (0.15 + (loadCurrentPct / 100) * 0.85) * 0.008;
+                    liIons.forEach(ion => {
+                        ion.t = (ion.t + ionSpeed) % 1;
+                        const ix = sepX1 + 6 + ion.t * Math.max(12, sepX2 - sepX1 - 12);
+                        const iy = topY + 46 + ion.lane * ((blockH - 68) / 2) + Math.sin(ion.t * Math.PI * 2) * 5;
+                        lCtx.beginPath();
+                        lCtx.arc(ix, iy, 3.6, 0, Math.PI * 2);
+                        lCtx.fillStyle = '#38bdf8';
+                        lCtx.fill();
+                    });
+
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'center';
+                    lCtx.fillStyle = '#c7d2fe';
+                    lCtx.fillText('CỰC ÂM', padX + sideW / 2, topY + 20);
+                    lCtx.fillStyle = '#7dd3fc';
+                    lCtx.fillText('CATHODE (Co)', cathodeX + sideW / 2, topY + 20);
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(`~${volt} V`, cathodeX + sideW / 2, topY + 35);
+
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#cbd5e1';
+                    lCtx.fillText(
+                        `SoC: ${socPct}%  •  TẢI: ${loadCurrentPct}%  •  ~${estTempC}°C  •  ${stability.toUpperCase()}`,
+                        padX,
+                        topY + blockH + 22
+                    );
+                } else {
+                    // Chế độ B: Điểm Curie ~1.115 °C & Siêu hợp kim Cobalt (25 °C -> 1.250 °C)
+                    const cInfo = computeCoCurieMetrics();
+                    const padX = 24;
+                    const topY = 22;
+                    const boxW = width - padX * 2;
+                    const boxH = Math.max(150, height - 74);
+
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.85)';
+                    lCtx.strokeStyle = cInfo.isFerromagnetic
+                        ? 'rgba(56, 189, 248, 0.45)'
+                        : 'rgba(251, 191, 36, 0.55)';
+                    lCtx.lineWidth = 1.5;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    const cols = 6;
+                    const rows = 3;
+                    const cellW = boxW / cols;
+                    const cellH = (boxH - 28) / rows;
+
+                    for (let r = 0; r < rows; r++) {
+                        for (let c = 0; c < cols; c++) {
+                            const mx = padX + (c + 0.5) * cellW;
+                            const my = topY + 24 + (r + 0.5) * cellH;
+                            const idx = r * cols + c;
+
+                            let angle = 0;
+                            if (cInfo.isFerromagnetic) {
+                                const nearCurieJitter = Math.max(0, (coTempC - 900) / 215) * 0.35;
+                                angle = Math.sin(timestamp * 0.004 + idx) * (0.04 + nearCurieJitter);
+                            } else {
+                                angle = Math.sin(timestamp * 0.008 + idx * 1.9) * Math.PI + Math.cos(idx * 2.7);
+                            }
+
+                            const len = Math.min(cellW, cellH) * 0.28;
+                            const dx = Math.cos(angle) * len;
+                            const dy = Math.sin(angle) * len;
+
+                            lCtx.strokeStyle = cInfo.isFerromagnetic ? '#38bdf8' : '#fbbf24';
+                            lCtx.lineWidth = 2;
+                            lCtx.beginPath();
+                            lCtx.moveTo(mx - dx, my - dy);
+                            lCtx.lineTo(mx + dx, my + dy);
+                            lCtx.stroke();
+
+                            lCtx.beginPath();
+                            lCtx.arc(mx + dx, my + dy, 3, 0, Math.PI * 2);
+                            lCtx.fillStyle = cInfo.isFerromagnetic ? '#bae6fd' : '#fde68a';
+                            lCtx.fill();
+                        }
+                    }
+
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = cInfo.isFerromagnetic ? '#7dd3fc' : '#fcd34d';
+                    lCtx.fillText(
+                        `${coTempC} °C  •  ${cInfo.stateLabel}  •  ${cInfo.strengthLabel.toUpperCase()}`,
+                        padX + 12,
+                        topY + 16
+                    );
+                }
+
+                requestAnimationFrame(renderCo27Lab);
+            }
+
+            updateCo27LabReadouts();
+            requestAnimationFrame(renderCo27Lab);
+
+
+            // =========================================================================
+            // 5. BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ COBALT (Co - 27)
+            // =========================================================================
+            const co27QuizData = [
+                {
+                    question: '1. Ai đã phân lập và chứng minh Cobalt là một nguyên tố kim loại riêng biệt (phân biệt với bismut) vào năm 1735, và hợp chất nào tạo sắc xanh coban kinh điển?',
+                    options: [
+                        'Georg Brandt (năm 1735); sắc xanh coban gắn liền với CoAl₂O₄ / hợp chất Co²⁺ với dải chuyển dịch d–d (~510–650 nm)',
+                        'Humphry Davy (năm 1735); sắc xanh coban do natri clorua tạo nên',
+                        'Marie Curie (năm 1735); sắc xanh coban do khí neon phát sáng'
+                    ],
+                    correct: 0,
+                    explanation: 'Chính xác! Năm 1735, Georg Brandt đã cô lập và chứng minh Cobalt là kim loại riêng biệt khỏi bismut (từ quặng gọi là "kobold"), đồng thời các hợp chất như CoAl₂O₄ và phức Co²⁺ tạo sắc xanh coban đặc trưng.'
+                },
+                {
+                    question: '2. Nguyên tử Cobalt (Z = 27) có cấu hình electron, đồng vị tự nhiên và điểm Curie gần đúng nào?',
+                    options: [
+                        '[Ar] 3d⁷ 4s² (K:2, L:8, M:15, N:2), đồng vị tự nhiên ⁵⁹Co ~100% và điểm Curie cao ~1.115 °C',
+                        '[Ar] 3d² 4s², đồng vị tự nhiên ²³⁸U và điểm Curie ~150 °C',
+                        '[Ne] 3s² 3p⁶, đồng vị tự nhiên ¹H và không có tính sắt từ'
+                    ],
+                    correct: 0,
+                    explanation: 'Đúng vậy! Cobalt (Z = 27, nguyên tử khối ~58,933 u, Nhóm 9 Chu kỳ 4) có cấu hình [Ar] 3d⁷ 4s², đồng vị tự nhiên ⁵⁹Co ~100% và là kim loại sắt từ với điểm Curie cao ~1.115 °C.'
+                },
+                {
+                    question: '3. Trong các nhóm ứng dụng của Cobalt, nhận định nào dưới đây là chính xác?',
+                    options: [
+                        'Dùng trong pin sạc Li-ion, siêu hợp kim chịu nhiệt tuabin, sắc tố xanh coban CoAl₂O₄, nam châm SmCo, vitamin B₁₂ và đồng vị ⁶⁰Co (có kiểm soát an toàn phóng xạ & khai thác vật liệu)',
+                        'Chỉ dùng làm chất làm lạnh lỏng cho nam châm siêu dẫn ở -269 °C',
+                        'Không liên quan đến pin sạc và hoàn toàn không thể tạo hợp kim chịu nhiệt'
+                    ],
+                    correct: 0,
+                    explanation: 'Tuyệt vời! Cobalt có mặt trong cực dương pin sạc Li-ion, siêu hợp kim chịu nhiệt tuabin, sắc tố xanh coban CoAl₂O₄, nam châm SmCo, vitamin B₁₂ và đồng vị ⁶⁰Co — đồng thời cần kiểm soát chặt chẽ an toàn phóng xạ và khai thác vật liệu.'
+                }
+            ];
+
+            const co27QuizContainer = document.getElementById('co27QuizContainer');
+            const co27QuizScore = document.getElementById('co27QuizScore');
+            const resetCo27QuizBtn = document.getElementById('resetCo27QuizBtn');
+            let co27QuizAnswers = [null, null, null];
+
+            function renderCo27Quiz() {
+                co27QuizContainer.innerHTML = '';
+                let score = 0;
+                co27QuizAnswers.forEach((ans, idx) => {
+                    if (ans === co27QuizData[idx].correct) score++;
+                });
+                co27QuizScore.textContent = `${score} / ${co27QuizData.length}`;
+
+                co27QuizData.forEach((q, qIdx) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-5 rounded-2xl bg-slate-950/90 border border-slate-800 flex flex-col justify-between space-y-4';
+
+                    const title = document.createElement('h4');
+                    title.className = 'font-bold text-white text-sm sm:text-base leading-snug';
+                    title.textContent = q.question;
+                    card.appendChild(title);
+
+                    const optsBox = document.createElement('div');
+                    optsBox.className = 'space-y-2';
+
+                    q.options.forEach((optText, oIdx) => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        const chosen = co27QuizAnswers[qIdx];
+                        const answered = chosen !== null;
+
+                        let cls = 'w-full text-left p-3 rounded-xl border text-xs sm:text-sm transition-all cursor-pointer ';
+                        if (!answered) {
+                            cls += 'bg-slate-900/90 border-slate-800 hover:border-sky-400/60 text-slate-200';
+                        } else if (oIdx === q.correct) {
+                            cls += 'bg-emerald-950/75 border-emerald-400 text-emerald-200 font-semibold';
+                        } else if (oIdx === chosen) {
+                            cls += 'bg-rose-950/75 border-rose-500 text-rose-200';
+                        } else {
+                            cls += 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+                        }
+
+                        btn.className = cls;
+                        btn.textContent = optText;
+                        btn.disabled = answered;
+                        btn.addEventListener('click', () => {
+                            co27QuizAnswers[qIdx] = oIdx;
+                            renderCo27Quiz();
+                        });
+                        optsBox.appendChild(btn);
+                    });
+
+                    card.appendChild(optsBox);
+
+                    const fb = document.createElement('div');
+                    if (co27QuizAnswers[qIdx] !== null) {
+                        const ok = co27QuizAnswers[qIdx] === q.correct;
+                        fb.className = `p-3 rounded-xl text-xs leading-relaxed ${
+                            ok
+                                ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-300'
+                                : 'bg-rose-500/10 border border-rose-500/30 text-rose-300'
+                        }`;
+                        fb.innerHTML = `<strong>${ok ? 'Chính xác!' : 'Chưa đúng!'}</strong> ${q.explanation}`;
+                    } else {
+                        fb.className = 'text-[11px] font-mono text-slate-500';
+                        fb.textContent = 'Nhấp vào một đáp án để chấm điểm tự động và xem giải thích chi tiết.';
+                    }
+                    card.appendChild(fb);
+
+                    co27QuizContainer.appendChild(card);
+                });
+            }
+
+            resetCo27QuizBtn.addEventListener('click', () => {
+                co27QuizAnswers = [null, null, null];
+                renderCo27Quiz();
+            });
+
+            renderCo27Quiz();
+        });
+    </script>
+</body>
+</html>
